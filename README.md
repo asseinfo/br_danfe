@@ -225,7 +225,7 @@ City         | Votorantim - SP
 CNPJ         | 71.434.064/0001-49
 IE           | 964.508.990.089
 
-You can generate new data using [4devs generators](http://www.4devs.com.br).
+You can generate new data using [4devs generators](http://www.4devs.com.br) or the [Código ao Ponto CNPJ and IE generator](https://codigoaoponto.com/ferramentas/gerador-de-cnpj).
 
 ## Deploy to Rubygems
 
